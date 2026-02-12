@@ -11,7 +11,7 @@
 
 # Citation
 
-OK I thought this was going to be at least a slight challenge for the AI, but no, I just wrote one prompt and it have a perfect answer. It is stupid how well AI can solve this class. 
+OK I thought this was going to be at least a slight challenge for the AI, but no, I just wrote one prompt and it have a perfect answer. It is stupid how well AI can solve this class. Part of my justification for using AI for everything is I am only minoring in CS (Majoring in ME) and have no expectation for needing to know HTML and CSS and JS later in life. Further, I have already made myself a website(hand coded) and am confident that should the need arise, I can teach myself what I need to know on the fly. 
 
 Prompt:
 
